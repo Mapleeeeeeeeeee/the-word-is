@@ -4,22 +4,9 @@
 
 the-word-is 是 Claude Code 的用詞教練。你用自己的話描述一個技術概念時，它會告訴你那個概念的專有名詞，並用這個詞改寫你的原話。
 
-例如你送出：
+例如你送出「列表有 100 筆訂單，結果每一筆又各查一次資料庫，好慢」，它會告訴你這叫 N+1 query：
 
-> 我想在 ORM 直接帶 where 去更新庫存，避免超賣
-
-鈴鐺會亮起，點開面板會看到類似這樣的建議：
-
-```
-你說    我想在 ORM 直接帶 where 去更新庫存，避免超賣
-改說    我想用 conditional update 更新庫存，避免超賣
-
-        conditional update　更新時帶條件，條件不成立就不寫入。
-󰓡       compare-and-swap　　值等於預期才換成新值。
-        CAS 比對的是值本身，conditional update 可以帶任何條件。
-
-        󰅖 [多講一點] [存下來] [我知道這個]
-```
+![the-word-is 的畫面：送出訊息後鈴鐺亮起，右側面板顯示用 N+1 query 改寫的句子、三個按鈕和詞彙本](docs/demo.png)
 
 ## 安裝
 
@@ -62,4 +49,4 @@ claude plugin install the-word-is --marketplace Mapleeeeeeeeeee/the-word-is
 
 ## 授權
 
-MIT
+[Apache License 2.0](LICENSE)
