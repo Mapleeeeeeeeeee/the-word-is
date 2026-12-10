@@ -1,0 +1,11 @@
+{
+  "name": "the-word-is",
+  "version": "0.1.0",
+  "description": "Rings a bell when something you described in your own words has an established technical term, and shows your sentence rewritten with it (Traditional Chinese)",
+  "author": {
+    "name": "Mapleeeeeeeeeee"
+  },
+  "repository": "https://github.com/Mapleeeeeeeeeee/the-word-is",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

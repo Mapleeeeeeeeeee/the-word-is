@@ -1,0 +1,13 @@
+{
+  "name": "the-word-is",
+  "owner": {
+    "name": "Mapleeeeeeeeeee"
+  },
+  "plugins": [
+    {
+      "name": "the-word-is",
+      "source": "./",
+      "description": "The technical term you were looking for"
+    }
+  ]
+}
